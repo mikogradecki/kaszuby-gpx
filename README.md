@@ -1,6 +1,6 @@
 # Kaszuby aktywnie – pliki GPX szlaków
 
-Repozytorium do projektu zaliczeniowego „Kaszuby aktywnie” (WordPress, przedmiot CMS).
+Repozytorium do projektu „Kaszuby aktywnie” .
 Zawiera ślady GPX dziewięciu szlaków na Kaszubach: po trzy dla turystyki rowerowej, kajakowej i pieszej.
 
 | Rodzaj | Plik | Szlak | Długość szlaku |
