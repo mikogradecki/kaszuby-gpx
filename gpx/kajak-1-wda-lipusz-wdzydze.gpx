@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Kaszuby aktywnie – strona zaliczeniowa" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Wda: Lipusz – Wdzydze Kiszewskie</name>
+    <desc>Wda: Lipusz – Wdzydze Kiszewskie. Oficjalna długość szlaku: ok. 22 km. Przebieg orientacyjny wyznaczony przez punkty kontrolne szlaku (miejscowości, jeziora, atrakcje); do nawigacji w terenie używaj oficjalnego śladu i oznakowania. Strona zaliczeniowa „Kaszuby aktywnie”.</desc>
+    <link href="https://kajaki.pomorskie.eu/en/rzeka/wda-2"><text>Źródło opisu szlaku</text></link>
+    <time>2026-12-05T10:00:00Z</time>
+    <keywords>Kaszuby, kajak, szlak, GPX</keywords>
+    <bounds minlat="54.012200" minlon="17.783300" maxlat="54.096900" maxlon="17.935800"/>
+  </metadata>
+  <wpt lat="54.096900" lon="17.783300"><name>Lipusz – start przy młynie</name><sym>Flag, Green</sym></wpt>
+  <wpt lat="54.064000" lon="17.862000"><name>Jezioro Schodno</name><sym>Scenic Area</sym></wpt>
+  <wpt lat="54.048000" lon="17.888000"><name>Ujście Trzebiochy</name><sym>Scenic Area</sym></wpt>
+  <wpt lat="54.021500" lon="17.913000"><name>Czarlina – bystrza</name><sym>Scenic Area</sym></wpt>
+  <wpt lat="54.016000" lon="17.923000"><name>Jezioro Radolne</name><sym>Scenic Area</sym></wpt>
+  <wpt lat="54.012200" lon="17.935800"><name>Wdzydze Kiszewskie – przystań</name><sym>Flag, Red</sym></wpt>
+  <trk>
+    <name>Wda: Lipusz – Wdzydze Kiszewskie</name>
+    <desc>Wda: Lipusz – Wdzydze Kiszewskie. Oficjalna długość szlaku: ok. 22 km. Przebieg orientacyjny wyznaczony przez punkty kontrolne szlaku (miejscowości, jeziora, atrakcje); do nawigacji w terenie używaj oficjalnego śladu i oznakowania. Strona zaliczeniowa „Kaszuby aktywnie”.</desc>
+    <type>Kayaking</type>
+    <trkseg>
+      <trkpt lat="54.096900" lon="17.783300"/>
+      <trkpt lat="54.096429" lon="17.784956"/>
+      <trkpt lat="54.095951" lon="17.786606"/>
+      <trkpt lat="54.095466" lon="17.788250"/>
+      <trkpt lat="54.094974" lon="17.789887"/>
+      <trkpt lat="54.094473" lon="17.791517"/>
+      <trkpt lat="54.093961" lon="17.793137"/>
+      <trkpt lat="54.093435" lon="17.794743"/>
+      <trkpt lat="54.092881" lon="17.796323"/>
+      <trkpt lat="54.092303" lon="17.797877"/>
+      <trkpt lat="54.091707" lon="17.799411"/>
+      <trkpt lat="54.091097" lon="17.800929"/>
+      <trkpt lat="54.090477" lon="17.802434"/>
+      <trkpt lat="54.089848" lon="17.803930"/>
+      <trkpt lat="54.089215" lon="17.805420"/>
+      <trkpt lat="54.088579" lon="17.806907"/>
+      <trkpt lat="54.087943" lon="17.808393"/>
+      <trkpt lat="54.087308" lon="17.809881"/>
+      <trkpt lat="54.086677" lon="17.811374"/>
+      <trkpt lat="54.086053" lon="17.812874"/>
+      <trkpt lat="54.085434" lon="17.814381"/>
+      <trkpt lat="54.084819" lon="17.815893"/>
+      <trkpt lat="54.084207" lon="17.817408"/>
+      <trkpt lat="54.083595" lon="17.818924"/>
+      <trkpt lat="54.082983" lon="17.820439"/>
+      <trkpt lat="54.082370" lon="17.821953"/>
+      <trkpt lat="54.081754" lon="17.823464"/>
+      <trkpt lat="54.081135" lon="17.824970"/>
+      <trkpt lat="54.080510" lon="17.826470"/>
+      <trkpt lat="54.079879" lon="17.827963"/>
+      <trkpt lat="54.079241" lon="17.829446"/>
+      <trkpt lat="54.078594" lon="17.830918"/>
+      <trkpt lat="54.077938" lon="17.832379"/>
+      <trkpt lat="54.077275" lon="17.833831"/>
+      <trkpt lat="54.076606" lon="17.835274"/>
+      <trkpt lat="54.075932" lon="17.836710"/>
+      <trkpt lat="54.075254" lon="17.838142"/>
+      <trkpt lat="54.074575" lon="17.839571"/>
+      <trkpt lat="54.073894" lon="17.840998"/>
+      <trkpt lat="54.073215" lon="17.842427"/>
+      <trkpt lat="54.072537" lon="17.843858"/>
+      <trkpt lat="54.071862" lon="17.845294"/>
+      <trkpt lat="54.071190" lon="17.846732"/>
+      <trkpt lat="54.070518" lon="17.848172"/>
+      <trkpt lat="54.069847" lon="17.849612"/>
+      <trkpt lat="54.069176" lon="17.851053"/>
+      <trkpt lat="54.068505" lon="17.852492"/>
+      <trkpt lat="54.067832" lon="17.853931"/>
+      <trkpt lat="54.067159" lon="17.855368"/>
+      <trkpt lat="54.066483" lon="17.856802"/>
+      <trkpt lat="54.065806" lon="17.858233"/>
+      <trkpt lat="54.065126" lon="17.859661"/>
+      <trkpt lat="54.064442" lon="17.861084"/>
+      <trkpt lat="54.063758" lon="17.862506"/>
+      <trkpt lat="54.063078" lon="17.863934"/>
+      <trkpt lat="54.062404" lon="17.865370"/>
+      <trkpt lat="54.061734" lon="17.866811"/>
+      <trkpt lat="54.061063" lon="17.868252"/>
+      <trkpt lat="54.060389" lon="17.869687"/>
+      <trkpt lat="54.059707" lon="17.871113"/>
+      <trkpt lat="54.059015" lon="17.872524"/>
+      <trkpt lat="54.058309" lon="17.873914"/>
+      <trkpt lat="54.057585" lon="17.875277"/>
+      <trkpt lat="54.056839" lon="17.876606"/>
+      <trkpt lat="54.056067" lon="17.877890"/>
+      <trkpt lat="54.055263" lon="17.879116"/>
+      <trkpt lat="54.054430" lon="17.880284"/>
+      <trkpt lat="54.053574" lon="17.881404"/>
+      <trkpt lat="54.052701" lon="17.882484"/>
+      <trkpt lat="54.051813" lon="17.883530"/>
+      <trkpt lat="54.050920" lon="17.884561"/>
+      <trkpt lat="54.050025" lon="17.885589"/>
+      <trkpt lat="54.049135" lon="17.886627"/>
+      <trkpt lat="54.048254" lon="17.887689"/>
+      <trkpt lat="54.047384" lon="17.888776"/>
+      <trkpt lat="54.046520" lon="17.889879"/>
+      <trkpt lat="54.045660" lon="17.890989"/>
+      <trkpt lat="54.044801" lon="17.892101"/>
+      <trkpt lat="54.043940" lon="17.893209"/>
+      <trkpt lat="54.043075" lon="17.894308"/>
+      <trkpt lat="54.042204" lon="17.895395"/>
+      <trkpt lat="54.041326" lon="17.896462"/>
+      <trkpt lat="54.040436" lon="17.897502"/>
+      <trkpt lat="54.039537" lon="17.898517"/>
+      <trkpt lat="54.038632" lon="17.899519"/>
+      <trkpt lat="54.037722" lon="17.900507"/>
+      <trkpt lat="54.036806" lon="17.901479"/>
+      <trkpt lat="54.035882" lon="17.902427"/>
+      <trkpt lat="54.034948" lon="17.903350"/>
+      <trkpt lat="54.034005" lon="17.904243"/>
+      <trkpt lat="54.033051" lon="17.905101"/>
+      <trkpt lat="54.032087" lon="17.905927"/>
+      <trkpt lat="54.031103" lon="17.906680"/>
+      <trkpt lat="54.030096" lon="17.907340"/>
+      <trkpt lat="54.029076" lon="17.907941"/>
+      <trkpt lat="54.028049" lon="17.908507"/>
+      <trkpt lat="54.027020" lon="17.909060"/>
+      <trkpt lat="54.025993" lon="17.909622"/>
+      <trkpt lat="54.024971" lon="17.910215"/>
+      <trkpt lat="54.023961" lon="17.910861"/>
+      <trkpt lat="54.022972" lon="17.911594"/>
+      <trkpt lat="54.022020" lon="17.912457"/>
+      <trkpt lat="54.021118" lon="17.913464"/>
+      <trkpt lat="54.020267" lon="17.914593"/>
+      <trkpt lat="54.019464" lon="17.915819"/>
+      <trkpt lat="54.018708" lon="17.917129"/>
+      <trkpt lat="54.017993" lon="17.918504"/>
+      <trkpt lat="54.017317" lon="17.919936"/>
+      <trkpt lat="54.016669" lon="17.921405"/>
+      <trkpt lat="54.016042" lon="17.922899"/>
+      <trkpt lat="54.015460" lon="17.924446"/>
+      <trkpt lat="54.014927" lon="17.926042"/>
+      <trkpt lat="54.014423" lon="17.927667"/>
+      <trkpt lat="54.013940" lon="17.929309"/>
+      <trkpt lat="54.013474" lon="17.930966"/>
+      <trkpt lat="54.013022" lon="17.932633"/>
+      <trkpt lat="54.012580" lon="17.934309"/>
+      <trkpt lat="54.012200" lon="17.935800"/>
+    </trkseg>
+  </trk>
+</gpx>
